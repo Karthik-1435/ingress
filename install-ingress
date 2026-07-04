@@ -1,0 +1,7 @@
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.15.1/deploy/static/provider/aws/deploy.yaml
+kubectl apply -f .
+kubectl get pods
+kubectl get deploy
+kubectl get ns
+kubectl get svc
+kubectl get ing
